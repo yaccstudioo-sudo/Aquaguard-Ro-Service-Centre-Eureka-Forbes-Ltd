@@ -299,42 +299,41 @@
         .hero-trust-strip i {
             color: var(--accent-teal);
         }
-
-        .hero-card {
+      .hero-card {
             background: var(--white);
             border-radius: var(--radius-lg);
-            padding: 16px;
+            padding: 12px;
             box-shadow: var(--shadow-lg);
             border: 1px solid var(--border-color);
         }
 
         .hero-img-wrapper {
-            position: relative;
-            border-radius: 12px;
+            border-radius: 8px;
             overflow: hidden;
+            background-color: var(--bg-light);
         }
 
         .hero-img-wrapper img {
             width: 100%;
-            height: 340px;
-            object-fit: cover;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
         }
 
         .img-caption {
-            position: absolute;
-            bottom: 12px;
-            left: 12px;
-            right: 12px;
-            background: rgba(15, 23, 42, 0.88);
-            backdrop-filter: blur(4px);
-            color: var(--white);
-            padding: 10px 14px;
-            border-radius: 8px;
-            font-size: 0.85rem;
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
             gap: 10px;
+            padding: 12px 6px 4px;
+            color: var(--dark-slate);
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .img-caption i {
+            color: var(--primary-blue);
+            margin-right: 5px;
         }
 
         .img-caption strong {
@@ -903,14 +902,15 @@
 
             <div class="hero-card">
                 <div class="hero-img-wrapper">
-                    <img src="https://pub-87791c561f3e4177ada84f95c06e60e1.r2.dev/shopfront14.webp" alt="Aquaguard Ro Service Centre Eureka Forbes Ltd Office Front in Laxmi Nagar, New Delhi">
-                    <div class="img-caption">
-                        <div>
-                            <strong>Aquaguard Ro Service Centre Eureka Forbes Ltd</strong>
-                            <span>Gali No-04, G floor, Add, D-200, N Pandav Nagar, Laxmi Nagar, New Delhi, Delhi, 110092</span>
-                        </div>
-                        <i class="fa-solid fa-store fa-lg" style="color: #38bdf8;"></i>
-                    </div>
+                    <img
+                        src="https://pub-87791c561f3e4177ada84f95c06e60e1.r2.dev/shopfront14.webp"
+                        alt="Aquaguard Ro Service Centre Eureka Forbes Ltd Office Front in Laxmi Nagar, New Delhi"
+                        style="width: 100%; height: auto; object-fit: contain;"
+                    />
+                </div>
+                <div class="img-caption">
+                    <span><i class="fa-solid fa-location-dot"></i> Gali No-04, G floor, Add, D-200, N Pandav Nagar, Laxmi Nagar, New Delhi, Delhi, 110092</span>
+                    <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> Verified Office</span>
                 </div>
             </div>
         </div>
